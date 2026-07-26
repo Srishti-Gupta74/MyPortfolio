@@ -32,6 +32,18 @@ const achievements = [
   },
   {
     id: '03',
+    tag: 'IDEATHON',
+    title: 'Top 100 — ThinkForBharat 1.0 – National Open Innovation Ideathon',
+    organization: 'Code Capital & Coffee',
+    date: 'July 2026',
+    description: 'A national-level open innovation ideathon presented by Code Capital & Coffee.',
+    highlights: [
+      'Secured a place in the elite Top 100 from over 2,000+ nationwide registrations in the ThinkForBharat 1.0 ideathon.',
+      'Recognized for presenting bold, innovative ideas to empower changemakers at a national scale.',
+    ],
+  },
+  {
+    id: '04',
     tag: 'CYBERSECURITY',
     title: 'Rank 42 — Confluence 2.0 International Innovation Hackathon',
     organization: 'SRMIST (The Helper) · Cybersecurity & Threat Intelligence',
@@ -47,7 +59,7 @@ const achievements = [
     video: 'https://youtu.be/osFoCaGa9Wc',
   },
   {
-    id: '04',
+    id: '05',
     tag: 'CYBERSECURITY',
     title: 'Finalist — National Secure AI Software & Systems Hackathon',
     organization: 'IIT Madras × BITS Goa (ISEA Phase-III) · Blue Team Challenge',
@@ -63,7 +75,7 @@ const achievements = [
       'https://www.linkedin.com/posts/activity-7467806899111927808-Uv8v?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF6B1lgBLs0M8HXew_JCb16LQOxhfGh-FcE',
   },
   {
-    id: '05',
+    id: '06',
     tag: 'WEBATHON',
     title: 'Participant — WebForge Smart Campus Webathon',
     organization: 'IEEE CIS MUJ · Manipal University Jaipur',
@@ -80,7 +92,7 @@ const achievements = [
       'https://www.linkedin.com/posts/activity-7477239105538584577-zt23?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF6B1lgBLs0M8HXew_JCb16LQOxhfGh-FcE',
   },
   {
-    id: '06',
+    id: '07',
     tag: 'AI CHALLENGE',
     title: 'Participant — Spooky AI (Real-Time Phishing Detection Agent)',
     organization: 'Google Gemini Live Agents Challenge · Google Cloud × Devpost',
