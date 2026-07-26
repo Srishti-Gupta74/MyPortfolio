@@ -41,6 +41,7 @@ const achievements = [
       'Secured a place in the elite Top 100 from over 2,000+ nationwide registrations in the ThinkForBharat 1.0 ideathon.',
       'Recognized for presenting bold, innovative ideas to empower changemakers at a national scale.',
     ],
+    certificate: '/think-for-bharat-cert.pdf',
   },
   {
     id: '04',
