@@ -18,7 +18,7 @@ const projects = [
       'Cybersecurity awareness and education platform designed especially for children and the elderly. Features bite-sized cyber lessons, gamified quizzes, a family dashboard, and AI threat simulation.',
     tech: ['Next.js', 'React', 'Supabase', 'Gemini AI'],
     github: 'https://github.com/Srishti-Gupta74/CyberSiksha',
-    live: 'https://cyber-siksha.vercel.app/',
+    live: 'https://cyber-siksha-theta.vercel.app/',
     video: 'https://youtu.be/osFoCaGa9Wc',
   },
   {
