@@ -77,23 +77,6 @@ const achievements = [
   },
   {
     id: '06',
-    tag: 'WEBATHON',
-    title: 'Participant — WebForge Smart Campus Webathon',
-    organization: 'IEEE CIS MUJ · Manipal University Jaipur',
-    date: 'May 2026',
-    description: 'Smart campus webathon organized by IEEE CIS MUJ at Manipal University Jaipur.',
-    highlights: [
-      'Architected and deployed DeskGuard, a smart library seat management system, solo in under 12 hours.',
-      'Solved campus seat hoarding using real-time QR booking, automated occupancy tracking, and admin controls.',
-      'Integrated a built-in Lo-Fi study music player and sleek neon UI to drive student retention.',
-    ],
-    certificate: '/webforge-cert.jpg',
-    video: 'https://youtu.be/HmawrT7Bu8g?si=mJZCg-p-RpNxfjU6',
-    linkedin:
-      'https://www.linkedin.com/posts/activity-7477239105538584577-zt23?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF6B1lgBLs0M8HXew_JCb16LQOxhfGh-FcE',
-  },
-  {
-    id: '07',
     tag: 'AI CHALLENGE',
     title: 'Participant — Spooky AI (Real-Time Phishing Detection Agent)',
     organization: 'Google Gemini Live Agents Challenge · Google Cloud × Devpost',
