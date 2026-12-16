@@ -39,7 +39,7 @@ const achievements = [
     description: 'In-person MLH Hacktoberfest Hack Day hosted at Manipal University Jaipur.',
     highlights: [
       'Selected among the Top 15 finalist teams (Team Hacktoberfesters) advancing to the finals.',
-      'Engineered Cortex (github.com/x1-xh/cortex), a Rust-based terminal AI coding agent and execution harness.',
+      'Co-built Cortex (github.com/x1-xh/cortex) with Team Hacktoberfesters, a Rust-based terminal AI coding agent and execution harness.',
     ],
     certificate: '/hacktoberfest-muj-cert.jpg',
   },
