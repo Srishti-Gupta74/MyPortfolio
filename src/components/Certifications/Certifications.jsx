@@ -3,6 +3,15 @@ import './Certifications.css';
 const certifications = [
   {
     id: '01',
+    title: 'Programming in Java (Elite + Gold · 94%)',
+    issuer: 'NPTEL · IIT Kharagpur',
+    date: 'Jul–Oct 2026',
+    credentialId: 'NPTEL26CS153S1156502345',
+    skills: ['Java', 'Object-Oriented Programming', '94% Consolidated Score', '42,917 Candidates'],
+    fileLink: '/nptel-java-cert.jpg',
+  },
+  {
+    id: '02',
     title: 'Google AI Essentials Specialization',
     issuer: 'Google',
     date: 'Issued Aug 2025',
@@ -11,7 +20,7 @@ const certifications = [
     fileLink: '/google-ai-essentials.pdf',
   },
   {
-    id: '02',
+    id: '03',
     title: 'Google Cybersecurity Specialization',
     issuer: 'Google',
     date: 'Issued Dec 2025',
@@ -20,7 +29,7 @@ const certifications = [
     fileLink: '/google-cybersecurity.pdf',
   },
   {
-    id: '03',
+    id: '04',
     title: 'Generative AI Mastermind',
     issuer: 'Outskill',
     date: 'Issued Oct 2025',
@@ -29,7 +38,7 @@ const certifications = [
     fileLink: '/outskill-genai.pdf',
   },
   {
-    id: '04',
+    id: '05',
     title: 'Cyber Security 101 Certificate',
     issuer: 'TryHackMe',
     date: 'Issued Jul 2026 · Expires Jul 2029',
@@ -87,7 +96,7 @@ const Certifications = () => {
                   rel="noopener noreferrer"
                   className="certifications__link"
                 >
-                  View Credential PDF ↗
+                  {cert.fileLink?.endsWith('.pdf') ? 'View Credential PDF' : 'View Credential'} ↗
                 </a>
               </div>
             </div>
