@@ -32,6 +32,19 @@ const achievements = [
   },
   {
     id: '03',
+    tag: 'HACKATHON',
+    title: 'Top 15 Finalist — MLH Hacktoberfest Hack Day Jaipur × Manipal University Jaipur',
+    organization: 'Major League Hacking (MLH) × DEV · Presenting Partner: DigitalOcean',
+    date: 'October 2026',
+    description: 'In-person MLH Hacktoberfest Hack Day hosted at Manipal University Jaipur.',
+    highlights: [
+      'Selected among the Top 15 finalist teams (Team Hacktoberfesters) advancing to the finals.',
+      'Engineered Cortex (github.com/x1-xh/cortex), a Rust-based terminal AI coding agent and execution harness.',
+    ],
+    certificate: '/hacktoberfest-muj-cert.jpg',
+  },
+  {
+    id: '04',
     tag: 'IDEATHON',
     title: 'Top 100 — ThinkForBharat 1.0 – National Open Innovation Ideathon',
     organization: 'Code Capital & Coffee',
@@ -44,7 +57,7 @@ const achievements = [
     certificate: '/think-for-bharat-cert.pdf',
   },
   {
-    id: '04',
+    id: '05',
     tag: 'CYBERSECURITY',
     title: 'Rank 42 — Confluence 2.0 International Innovation Hackathon',
     organization: 'SRMIST (The Helper) · Cybersecurity & Threat Intelligence',
@@ -60,7 +73,7 @@ const achievements = [
     video: 'https://youtu.be/osFoCaGa9Wc',
   },
   {
-    id: '05',
+    id: '06',
     tag: 'CYBERSECURITY',
     title: 'Finalist — National Secure AI Software & Systems Hackathon',
     organization: 'IIT Madras × BITS Goa (ISEA Phase-III) · Blue Team Challenge',
@@ -74,19 +87,6 @@ const achievements = [
     certificate: '/iit-madras-cert.jpg',
     linkedin:
       'https://www.linkedin.com/posts/activity-7467806899111927808-Uv8v?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF6B1lgBLs0M8HXew_JCb16LQOxhfGh-FcE',
-  },
-  {
-    id: '06',
-    tag: 'HACKATHON',
-    title: 'Top 15 Finalist — MLH Hacktoberfest Hack Day Jaipur × Manipal University Jaipur',
-    organization: 'Major League Hacking (MLH) × DEV · Presenting Partner: DigitalOcean',
-    date: 'October 2026',
-    description: 'In-person MLH Hacktoberfest Hack Day hosted at Manipal University Jaipur.',
-    highlights: [
-      'Selected among the Top 15 finalist teams (Team Hacktoberfesters) advancing to the finals.',
-      'Engineered Cortex (github.com/x1-xh/cortex), a Rust-based terminal AI coding agent and execution harness.',
-    ],
-    certificate: '/hacktoberfest-muj-cert.jpg',
   },
   {
     id: '07',
