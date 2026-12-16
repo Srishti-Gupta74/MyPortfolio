@@ -77,6 +77,19 @@ const achievements = [
   },
   {
     id: '06',
+    tag: 'HACKATHON',
+    title: 'Top 15 Finalist — MLH Hacktoberfest Hack Day Jaipur × Manipal University Jaipur',
+    organization: 'Major League Hacking (MLH) × DEV · Presenting Partner: DigitalOcean',
+    date: 'October 2026',
+    description: 'In-person MLH Hacktoberfest Hack Day hosted at Manipal University Jaipur.',
+    highlights: [
+      'Selected among the Top 15 finalist teams (Team Hacktoberfesters) advancing to the finals.',
+      'Engineered Cortex (github.com/x1-xh/cortex), a Rust-based terminal AI coding agent and execution harness.',
+    ],
+    certificate: '/hacktoberfest-muj-cert.jpg',
+  },
+  {
+    id: '07',
     tag: 'AI CHALLENGE',
     title: 'Participant — Spooky AI (Real-Time Phishing Detection Agent)',
     organization: 'Google Gemini Live Agents Challenge · Google Cloud × Devpost',
