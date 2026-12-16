@@ -29,6 +29,7 @@ const achievements = [
       'Architected SupplyShield AI, an Adaptive Conformal Risk Triage system (Gibbs & Candès ACI) designed to protect essential goods (food, medicine, emergency materials) during sudden demand shocks.',
       'Engineered calibrated confidence bounds and an automated Forecast Reliability Score (0–100) to replace static point predictions for downstream inventory directives.',
     ],
+    certificate: '/ai-for-public-good-cert.jpg',
   },
   {
     id: '03',
