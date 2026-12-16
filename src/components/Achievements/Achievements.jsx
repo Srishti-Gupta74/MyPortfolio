@@ -45,6 +45,18 @@ const achievements = [
   },
   {
     id: '04',
+    tag: 'HACKATHON',
+    title: 'Top 13 Finalist — OFFGRID 24-Hour Hackathon (TechIdeate)',
+    organization: 'IEEE Student Branch · Manipal University Jaipur',
+    date: '2026',
+    description: '24-hour hackathon organized by IEEE Student Branch, Manipal University Jaipur under TechIdeate.',
+    highlights: [
+      'Shortlisted among the Top 13 teams advancing to the hackathon finale.',
+    ],
+    certificate: '/offgrid-cert.jpg',
+  },
+  {
+    id: '05',
     tag: 'IDEATHON',
     title: 'Top 100 — ThinkForBharat 1.0 – National Open Innovation Ideathon',
     organization: 'Code Capital & Coffee',
@@ -57,7 +69,7 @@ const achievements = [
     certificate: '/think-for-bharat-cert.pdf',
   },
   {
-    id: '05',
+    id: '06',
     tag: 'CYBERSECURITY',
     title: 'Rank 42 — Confluence 2.0 International Innovation Hackathon',
     organization: 'SRMIST (The Helper) · Cybersecurity & Threat Intelligence',
@@ -73,7 +85,7 @@ const achievements = [
     video: 'https://youtu.be/osFoCaGa9Wc',
   },
   {
-    id: '06',
+    id: '07',
     tag: 'CYBERSECURITY',
     title: 'Finalist — National Secure AI Software & Systems Hackathon',
     organization: 'IIT Madras × BITS Goa (ISEA Phase-III) · Blue Team Challenge',
@@ -89,7 +101,7 @@ const achievements = [
       'https://www.linkedin.com/posts/activity-7467806899111927808-Uv8v?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF6B1lgBLs0M8HXew_JCb16LQOxhfGh-FcE',
   },
   {
-    id: '07',
+    id: '08',
     tag: 'AI CHALLENGE',
     title: 'Participant — Spooky AI (Real-Time Phishing Detection Agent)',
     organization: 'Google Gemini Live Agents Challenge · Google Cloud × Devpost',
