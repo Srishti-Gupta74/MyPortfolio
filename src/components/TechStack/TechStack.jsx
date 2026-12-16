@@ -24,7 +24,6 @@ const levelingUp = [
   'Web Development',
   'Data Structures & Algorithms',
   'Artificial Intelligence',
-  'Cybersecurity',
   'Open Source',
 ];
 
