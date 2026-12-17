@@ -9,7 +9,7 @@ const educationList = [
     period: '2025 — 2029',
     grade: '9.89 GPA (Dean’s List)',
     highlights: [
-      'Achieved the highest first-year Semester GPA (9.8948) in the B.Tech CSE program.',
+      'Achieved a 9.89 GPA across Semesters 1 & 2 in the B.Tech CSE program.',
       'Honoured on the prestigious Dean’s List for outstanding academic excellence.',
     ],
   },

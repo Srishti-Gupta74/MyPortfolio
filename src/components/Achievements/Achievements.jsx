@@ -7,9 +7,9 @@ const achievements = [
     title: 'Dean’s List for Academic Excellence — 9.89 GPA',
     organization: 'Manipal University Jaipur · Department of Computer Science & Engineering (B.Tech CSE)',
     date: 'July 2026',
-    description: 'Awarded Dean’s List honors by the Department of CSE, Manipal University Jaipur, for achieving the highest first-year GPA (9.8948).',
+    description: 'Awarded Dean’s List honors by the Department of CSE, Manipal University Jaipur, for achieving a 9.89 GPA across Semesters 1 & 2.',
     highlights: [
-      'Ranked #1 across first-year B.Tech Computer Science & Engineering foundational coursework with a 9.8948 GPA.',
+      'Maintained a 9.89 GPA across both Semesters 1 & 2 in foundational B.Tech Computer Science & Engineering coursework.',
       'Honoured by the Dean of FoSTA and First-Year Coordinator while balancing national hackathon finishes and full-stack engineering.',
     ],
     certificate: '/deans-list-cert.jpg',
