@@ -5,8 +5,8 @@ const projects = [
     id: '01',
     title: 'SwarmOS',
     description:
-      'Autonomous space infrastructure operating system & decentralized swarm intelligence simulation platform. Orchestrates peer-to-peer satellite networks for collision avoidance, orbital intelligence, and self-healing constellations.',
-    tech: ['TypeScript', 'Next.js', 'AI Swarm', 'Orbital Sim'],
+      'Real-time 3D orbital simulation where autonomous satellite swarms exchange peer-to-peer telemetry, reach consensus, and avoid collisions.',
+    tech: ['TypeScript', 'Next.js', 'Three.js', 'AI Swarm'],
     github: 'https://github.com/Srishti-Gupta74/SwarmOS.git',
     live: 'https://swarm-os-green.vercel.app/',
     video: 'https://youtu.be/NXE_kSIRdZk?si=8xXzPJfGqZb-DHXR',
@@ -15,7 +15,7 @@ const projects = [
     id: '02',
     title: 'AetherOS',
     description:
-      'Interactive 3D quantum command interface & WebGL reality visualizer featuring procedural rotating crystal fields, orbital causality rings, audio-reactive resonance tuning, and animated boot sequences.',
+      'Interactive 3D WebGL command console with procedural crystal fields, orbital causality rings, synthesized Web Audio, and glassmorphic controls.',
     tech: ['Three.js', 'React Three Fiber', 'React', 'WebGL'],
     github: 'https://github.com/Srishti-Gupta74/AetherOS',
     live: 'https://aether-os-orpin-iota.vercel.app/',
@@ -24,7 +24,7 @@ const projects = [
     id: '03',
     title: 'CyberSiksha',
     description:
-      'Cybersecurity awareness and education platform designed especially for children and the elderly. Features bite-sized cyber lessons, gamified quizzes, a family dashboard, and AI threat simulation.',
+      'Gamified cyber-safety platform for kids and elders pairing interactive scam simulations with Supabase Realtime family sync and Gemini AI guidance.',
     tech: ['Next.js', 'React', 'Supabase', 'Gemini AI'],
     github: 'https://github.com/Srishti-Gupta74/CyberSiksha',
     live: 'https://cyber-siksha-theta.vercel.app/',
@@ -34,7 +34,7 @@ const projects = [
     id: '04',
     title: 'DeskGuard',
     description:
-      'Smart library seat management system with QR-based seat booking, real-time occupancy tracking, and automated seat recovery to solve seat hoarding.',
+      'Smart campus library seat manager eliminating seat hoarding through QR check-ins, live occupancy tracking, and automated seat recovery.',
     tech: ['TypeScript', 'React', 'CSS'],
     github: 'https://github.com/Srishti-Gupta74/deskguard',
     live: 'https://deskguard-lovat.vercel.app/',
@@ -44,7 +44,7 @@ const projects = [
     id: '05',
     title: 'Spooky',
     description:
-      'Multimodal AI cybersecurity guardian that monitors your screen in real time, runs OCR to detect suspicious keywords, and triggers fullscreen alerts for phishing.',
+      'Real-time desktop phishing guardian combining Tesseract OCR filtering, Gemini Vision screen analysis, voice Q&A, and Firebase threat logging.',
     tech: ['Python', 'Gemini AI'],
     github: 'https://github.com/Srishti-Gupta74/Spooky',
     live: 'https://spooky-blue.vercel.app/',
@@ -55,8 +55,8 @@ const projects = [
     id: '06',
     title: 'InterviewSim',
     description:
-      'AI-powered mock interview simulator that helps users prepare for technical and behavioral interviews with instant feedback and real scenarios.',
-    tech: ['JavaScript', 'HTML', 'CSS'],
+      'Adaptive 5-phase mock interview simulator powered by Gemini AI with resume parsing, live answer scoring, and downloadable PDF scorecards.',
+    tech: ['React', 'JavaScript', 'Gemini AI'],
     github: 'https://github.com/Srishti-Gupta74/InterviewSim',
     live: 'https://interview-sim-eta.vercel.app/',
     video: 'https://youtu.be/bBofdpzKsHk',
@@ -65,8 +65,8 @@ const projects = [
     id: '07',
     title: 'ForgeShield',
     description:
-      'Forgery detection & document authentication tool. Uses image analysis techniques to identify inconsistencies and protect against digital forgery.',
-    tech: ['HTML', 'CSS', 'JavaScript'],
+      'Document forgery detector fusing pixel-level Error Level Analysis (ELA), Gemini Vision inspection, and SHA-256 verification reports.',
+    tech: ['Python', 'Flask', 'Gemini AI'],
     github: 'https://github.com/Srishti-Gupta74/ForgeShield',
   },
 ];
