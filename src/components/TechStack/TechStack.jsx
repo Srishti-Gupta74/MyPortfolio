@@ -3,7 +3,7 @@ import './TechStack.css';
 const arsenal = [
   { id: '01', name: 'Python', category: 'LANGUAGE' },
   { id: '02', name: 'C', category: 'LANGUAGE' },
-  { id: '03', name: 'C++', category: 'LANGUAGE' },
+  { id: '03', name: 'Java', category: 'LANGUAGE' },
   { id: '04', name: 'JavaScript', category: 'LANGUAGE' },
   { id: '05', name: 'HTML5 / CSS3', category: 'FRONTEND' },
   { id: '06', name: 'Git', category: 'VERSIONING' },

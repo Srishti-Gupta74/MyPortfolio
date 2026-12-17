@@ -11,7 +11,7 @@ const skills = [
   'Open Source',
   'Python',
   'C',
-  'C++',
+  'Java',
   'JavaScript',
   'HTML5',
   'CSS3',
