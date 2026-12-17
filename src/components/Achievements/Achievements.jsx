@@ -71,7 +71,7 @@ const achievements = [
   },
   {
     id: '06',
-    tag: 'CYBERSECURITY',
+    tag: 'HACKATHON',
     title: 'Rank 42 — Confluence 2.0 International Innovation Hackathon',
     organization: 'SRMIST (The Helper) · Cybersecurity & Threat Intelligence',
     date: 'June 2026',
