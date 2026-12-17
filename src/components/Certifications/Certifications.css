@@ -1,33 +1,33 @@
 /* ===== Certifications Section ===== */
 .certifications {
-  padding: 1.5rem 0 2rem;
+  padding: 1.25rem 0 1.5rem;
   background-color: var(--background);
   position: relative;
   border-top: 1px solid rgba(26, 26, 31, 0.06);
 }
 
 .certifications__content {
-  max-width: 1000px;
+  max-width: 1100px;
 }
 
 /* Header */
 .certifications__header {
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .certifications__heading {
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-size: clamp(2.2rem, 4vw, 3rem);
   font-weight: 300;
   letter-spacing: -0.03em;
   color: var(--foreground);
   line-height: 1.1;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.35rem;
 }
 
 .certifications__label {
   font-family: var(--font-sans);
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   font-weight: 600;
   color: #888888;
   letter-spacing: 0.1em;
@@ -38,7 +38,13 @@
 .certifications__grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 2rem;
+  gap: 1.15rem;
+}
+
+@media (min-width: 960px) {
+  .certifications__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 /* Card */
@@ -46,7 +52,7 @@
   background: var(--background);
   border: 1px solid rgba(26, 26, 31, 0.1);
   border-radius: 8px;
-  padding: 2rem;
+  padding: 1.15rem 1.25rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -66,61 +72,61 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-bottom: 1rem;
+  margin-bottom: 0.55rem;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .certifications__issuer {
   font-family: var(--font-sans);
-  font-size: 0.75rem;
+  font-size: 0.68rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   color: var(--foreground);
   background: #f0f0eb;
-  padding: 0.25rem 0.65rem;
+  padding: 0.18rem 0.5rem;
   border-radius: 4px;
 }
 
 .certifications__date {
   font-family: var(--font-sans);
-  font-size: 0.8rem;
+  font-size: 0.74rem;
   color: #777777;
 }
 
 /* Title */
 .certifications__title {
   font-family: var(--font-display);
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   font-weight: 400;
   color: var(--foreground);
-  line-height: 1.3;
-  margin-bottom: 1rem;
+  line-height: 1.25;
+  margin-bottom: 0.55rem;
 }
 
 /* Credential ID Pill */
 .certifications__id-wrapper {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.35rem;
   background: #f8f8f6;
   border: 1px solid #e5e5e0;
-  padding: 0.25rem 0.6rem;
+  padding: 0.15rem 0.45rem;
   border-radius: 4px;
-  margin-bottom: 1.25rem;
+  margin-bottom: 0.65rem;
   width: fit-content;
 }
 
 .certifications__id-label {
-  font-size: 0.75rem;
+  font-size: 0.68rem;
   color: #888888;
   font-weight: 600;
 }
 
 .certifications__id-code {
   font-family: monospace;
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   color: var(--foreground);
   font-weight: 600;
 }
@@ -129,15 +135,15 @@
 .certifications__skills {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-bottom: 1.75rem;
+  gap: 0.3rem;
+  margin-bottom: 0.85rem;
 }
 
 .certifications__skill-tag {
-  font-size: 0.75rem;
+  font-size: 0.68rem;
   color: var(--muted-foreground);
   background: #f5f5f0;
-  padding: 0.2rem 0.55rem;
+  padding: 0.14rem 0.42rem;
   border-radius: 4px;
   border: 1px solid rgba(0, 0, 0, 0.04);
 }
@@ -145,14 +151,14 @@
 /* Footer Link */
 .certifications__footer {
   margin-top: auto;
-  padding-top: 1.25rem;
+  padding-top: 0.65rem;
   border-top: 1px solid rgba(26, 26, 31, 0.06);
 }
 
 .certifications__link {
   font-family: var(--font-display);
   font-style: italic;
-  font-size: 1rem;
+  font-size: 0.92rem;
   color: var(--foreground);
   text-decoration: none;
   display: inline-block;
@@ -189,6 +195,6 @@
     grid-template-columns: 1fr;
   }
   .certifications__card {
-    padding: 1.5rem;
+    padding: 1.1rem;
   }
 }
