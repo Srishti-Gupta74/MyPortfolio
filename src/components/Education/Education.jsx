@@ -7,9 +7,9 @@ const educationList = [
     title: 'Bachelor of Technology — Computer Science & Engineering',
     institution: 'Manipal University Jaipur',
     period: '2025 — 2029',
-    grade: '9.89 GPA (Dean’s List)',
+    grade: '9.68 CGPA (Dean’s List)',
     highlights: [
-      'Achieved a 9.89 GPA across Semesters 1 & 2 in the B.Tech CSE program.',
+      'Current CGPA: 9.68 · Achieved a 9.89 GPA across Semesters 1 & 2 in the B.Tech CSE program.',
       'Honoured on the prestigious Dean’s List for outstanding academic excellence.',
     ],
   },
