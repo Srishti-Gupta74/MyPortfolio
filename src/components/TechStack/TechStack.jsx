@@ -2,26 +2,31 @@ import './TechStack.css';
 
 const arsenal = [
   { id: '01', name: 'Python', category: 'LANGUAGE' },
-  { id: '02', name: 'C', category: 'LANGUAGE' },
-  { id: '03', name: 'Java', category: 'LANGUAGE' },
+  { id: '02', name: 'Java', category: 'LANGUAGE' },
+  { id: '03', name: 'C', category: 'LANGUAGE' },
   { id: '04', name: 'JavaScript', category: 'LANGUAGE' },
-  { id: '05', name: 'HTML5 / CSS3', category: 'FRONTEND' },
-  { id: '06', name: 'Git', category: 'VERSIONING' },
-  { id: '07', name: 'Linux', category: 'ENVIRONMENT' },
-  { id: '08', name: 'Firebase / Supabase', category: 'DATABASE' },
+  { id: '05', name: 'React / Next.js', category: 'FRONTEND' },
+  { id: '06', name: 'HTML5 / CSS3', category: 'FRONTEND' },
+  { id: '07', name: 'Three.js / R3F', category: '3D & WEBGL' },
+  { id: '08', name: 'MySQL / RDBMS', category: 'DATABASE' },
+  { id: '09', name: 'Firebase / Supabase', category: 'DATABASE' },
+  { id: '10', name: 'REST APIs', category: 'BACKEND' },
+  { id: '11', name: 'Git / GitHub', category: 'VERSIONING' },
+  { id: '12', name: 'Linux', category: 'ENVIRONMENT' },
 ];
 
 const aiCompetencies = [
-  { name: 'Generative AI & LLMs', tag: 'COMPETENCY' },
-  { name: 'Interactive 3D Simulations', tag: 'SIMULATION' },
+  { name: 'Generative AI Development & LLMs', tag: 'DEVELOPMENT' },
   { name: 'Prompt Engineering', tag: 'WORKFLOW' },
+  { name: 'Generative AI Tools & Image Gen', tag: 'CREATIVE AI' },
+  { name: 'Interactive 3D Simulations', tag: 'SIMULATION' },
   { name: 'Multimodal AI & OCR', tag: 'COMPUTER VISION' },
   { name: 'AI Agent Workflows', tag: 'AUTOMATION' },
 ];
 
 const levelingUp = [
+  'Full-Stack Development',
   'Software Engineering',
-  'Web Development',
   'Data Structures & Algorithms',
   'Artificial Intelligence',
   'Open Source',
