@@ -17,10 +17,10 @@ const Hero = () => {
           <div className="hero__aside reveal reveal--delay-1" id="about">
             <p className="hero__description" id="hero-description">
               BTech CSE '29 at Manipal University Jaipur. Passionate about
-              Software Engineering, Coding, Artificial Intelligence, Cybersecurity,
+              Software Engineering, Full-Stack Development, Artificial Intelligence,
               Web Development, and Open Source{' '}
               <span className="hero__description-italic">
-                — crafting secure, intelligent digital experiences that matter.
+                — crafting scalable, intelligent digital experiences that matter.
               </span>
             </p>
 
