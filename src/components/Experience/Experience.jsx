@@ -34,7 +34,7 @@ const experiences = [
     period: 'May 2026 — Present',
     type: 'Experience',
     description:
-      'Mastered core Git & GitHub workflows, version control commands, branching strategies, and collaborative open-source development through hands-on contributions and peer code reviews.',
+      'Practiced Git & GitHub workflows, branching, pull requests, and collaborative open-source contributions with peer code reviews.',
   },
   {
     id: '05',
