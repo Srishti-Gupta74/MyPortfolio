@@ -36,7 +36,7 @@ const achievements = [
     title: 'Top 15 Finalist — MLH Hacktoberfest Hack Day Jaipur × Manipal University Jaipur',
     organization: 'Major League Hacking (MLH) × DEV · Presenting Partner: DigitalOcean',
     date: 'October 2026',
-    description: 'In-person MLH Hacktoberfest Hack Day hosted at Manipal University Jaipur.',
+    description: 'MLH Hacktoberfest Hack Day hosted at Manipal University Jaipur.',
     highlights: [
       'Selected among the Top 15 finalist teams (Team Hacktoberfesters) advancing to the finals.',
       'Co-built Cortex (github.com/x1-xh/cortex) with Team Hacktoberfesters, a Rust-based terminal AI coding agent and execution harness.',
