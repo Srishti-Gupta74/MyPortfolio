@@ -13,6 +13,15 @@ const projects = [
   },
   {
     id: '02',
+    title: 'AetherOS',
+    description:
+      'Interactive 3D quantum command interface & WebGL reality visualizer featuring procedural rotating crystal fields, orbital causality rings, audio-reactive resonance tuning, and animated boot sequences.',
+    tech: ['Three.js', 'React Three Fiber', 'React', 'WebGL'],
+    github: 'https://github.com/Srishti-Gupta74/AetherOS',
+    live: 'https://aether-os-orpin-iota.vercel.app/',
+  },
+  {
+    id: '03',
     title: 'CyberSiksha',
     description:
       'Cybersecurity awareness and education platform designed especially for children and the elderly. Features bite-sized cyber lessons, gamified quizzes, a family dashboard, and AI threat simulation.',
@@ -22,7 +31,7 @@ const projects = [
     video: 'https://youtu.be/osFoCaGa9Wc',
   },
   {
-    id: '03',
+    id: '04',
     title: 'DeskGuard',
     description:
       'Smart library seat management system with QR-based seat booking, real-time occupancy tracking, and automated seat recovery to solve seat hoarding.',
@@ -32,7 +41,7 @@ const projects = [
     video: 'https://youtu.be/HmawrT7Bu8g?si=mJZCg-p-RpNxfjU6',
   },
   {
-    id: '04',
+    id: '05',
     title: 'Spooky',
     description:
       'Multimodal AI cybersecurity guardian that monitors your screen in real time, runs OCR to detect suspicious keywords, and triggers fullscreen alerts for phishing.',
@@ -43,7 +52,7 @@ const projects = [
     devpost: 'https://share.google/l6LNxiuy9AvKGZQrF',
   },
   {
-    id: '05',
+    id: '06',
     title: 'InterviewSim',
     description:
       'AI-powered mock interview simulator that helps users prepare for technical and behavioral interviews with instant feedback and real scenarios.',
@@ -53,7 +62,7 @@ const projects = [
     video: 'https://youtu.be/bBofdpzKsHk',
   },
   {
-    id: '06',
+    id: '07',
     title: 'ForgeShield',
     description:
       'Forgery detection & document authentication tool. Uses image analysis techniques to identify inconsistencies and protect against digital forgery.',
