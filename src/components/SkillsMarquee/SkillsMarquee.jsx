@@ -6,7 +6,7 @@ const skills = [
   'Web Development',
   'Data Structures & Algorithms',
   'Artificial Intelligence',
-  'Cybersecurity',
+  'Full-Stack Development',
   'Prompt Engineering',
   'Open Source',
   'Python',
