@@ -60,6 +60,10 @@
   align-items: flex-start;
 }
 
+.techstack__row:last-child {
+  align-items: center;
+}
+
 @media (min-width: 900px) {
   .techstack__row {
     grid-template-columns: 270px 1fr;
