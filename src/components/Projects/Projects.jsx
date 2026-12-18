@@ -22,6 +22,14 @@ const projects = [
   },
   {
     id: '03',
+    title: 'SupplyShield AI',
+    description:
+      'Probabilistic supply chain risk triage using LightGBM and Adaptive Conformal Inference to compute calibrated bounds and 0–100 reliability scores.',
+    tech: ['Python', 'LightGBM', 'MAPIE', 'Streamlit'],
+    github: 'https://github.com/Srishti-Gupta74/SupplyChain-AI',
+  },
+  {
+    id: '04',
     title: 'CyberSiksha',
     description:
       'Gamified cyber-safety platform for kids and elders pairing interactive scam simulations with Supabase Realtime family sync and Gemini AI guidance.',
@@ -31,7 +39,7 @@ const projects = [
     video: 'https://youtu.be/osFoCaGa9Wc',
   },
   {
-    id: '04',
+    id: '05',
     title: 'DeskGuard',
     description:
       'Smart campus library seat manager eliminating seat hoarding through QR check-ins, live occupancy tracking, and automated seat recovery.',
@@ -41,7 +49,7 @@ const projects = [
     video: 'https://youtu.be/HmawrT7Bu8g?si=mJZCg-p-RpNxfjU6',
   },
   {
-    id: '05',
+    id: '06',
     title: 'Spooky',
     description:
       'Real-time desktop phishing guardian combining Tesseract OCR filtering, Gemini Vision screen analysis, voice Q&A, and Firebase threat logging.',
@@ -52,7 +60,7 @@ const projects = [
     devpost: 'https://share.google/l6LNxiuy9AvKGZQrF',
   },
   {
-    id: '06',
+    id: '07',
     title: 'InterviewSim',
     description:
       'Adaptive 5-phase mock interview simulator powered by Gemini AI with resume parsing, live answer scoring, and downloadable PDF scorecards.',
@@ -62,7 +70,7 @@ const projects = [
     video: 'https://youtu.be/bBofdpzKsHk',
   },
   {
-    id: '07',
+    id: '08',
     title: 'ForgeShield',
     description:
       'Document forgery detector fusing pixel-level Error Level Analysis (ELA), Gemini Vision inspection, and SHA-256 verification reports.',
